@@ -65,7 +65,7 @@ export default function ProductsPage({ onOpenDemo }) {
           {/* Quick Stats Grid */}
           <div className="banner-stats-grid">
             <div className="banner-stat-card">
-              <span className="banner-stat-number">10</span>
+              <span className="banner-stat-number">11</span>
               <span className="banner-stat-desc">Specialized Eco Products</span>
             </div>
             <div className="banner-stat-card">
@@ -73,7 +73,7 @@ export default function ProductsPage({ onOpenDemo }) {
               <span className="banner-stat-desc">Waterless Urinal (Incl. 18% GST)</span>
             </div>
             <div className="banner-stat-card">
-              <span className="banner-stat-number">₹1,500</span>
+              <span className="banner-stat-number">Rs 1,500</span>
               <span className="banner-stat-desc">Urinal Coupling (Incl. 18% GST)</span>
             </div>
             <div className="banner-stat-card">

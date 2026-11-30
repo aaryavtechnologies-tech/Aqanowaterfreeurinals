@@ -2,6 +2,48 @@ import React, { useState } from 'react';
 
 export const productsData = [
   {
+    id: 'mollisaqua-water-conditioner',
+    name: 'MOLLISAQUA® Water Softener / Conditioner',
+    tagline: 'Physical Catalytic Whole-Property Hard Water Softener & Conditioner',
+    category: 'Water Conditioning',
+    categoryIcon: '💧',
+    status: 'AVAILABLE',
+    icon: '💧',
+    themeColor: '#0284c7',
+    badgeText: 'Flagship System',
+    price: 'Custom Sized (1/2" to 8"+)',
+    image: '/assets/images/mollisaqua-product-units.jpg',
+    gallery: [
+      '/assets/images/mollisaqua-product-units.jpg',
+    ],
+    quickSpecs: ['Zero Salt / Resin', 'Hydrodynamic Power', '25+ Yrs Lifespan', 'SS Construction'],
+    featuredBenefits: [
+      {
+        type: 'maintenance',
+        tag: 'LIFETIME ASSURANCE',
+        title: 'NO MAINTENANCE FOR LIFE TIME',
+        desc: 'Zero salt refills, zero resin replacement, zero filter cartridges, and zero regular service calls. Permanent fit-and-forget catalytic alloy core.',
+      },
+      {
+        type: 'waterloss',
+        tag: '100% CONSERVATION',
+        title: 'ZERO WATER LOSS',
+        desc: '100% water throughput conserved with 0% drain water, zero backwash cycles, and zero rejected wastewater. 100% eco-friendly.',
+      },
+    ],
+    description:
+      'Next-generation catalytic water softener & conditioner physically neutralizing hard water calcium and magnesium scaling without salt, power, or chemicals. Protects plumbing lines, fixtures, geysers, boilers, and borewells across homes, societies, factories, and farms.',
+    highlights: [
+      'NO MAINTENANCE FOR LIFE TIME: Zero salt bags, chemicals, or servicing for 25+ years',
+      'ZERO WATER LOSS: No backwash line, zero drainage waste, 100% volume preserved',
+      'Prevents and gradually descales existing limescale deposits in pipes and fixtures',
+      'Retains vital healthy minerals (Calcium & Magnesium) in non-adherent Aragonite form',
+      'Engineered in Ahmedabad for Gujarat hard water conditions with heavy-duty SS casing',
+      'Direct factory sizing and expert consultation by Mukeshbhai Thakkar',
+    ],
+    idealFor: 'Flats, Bungalows, Residential Societies, Commercial Complexes, Factories & Agriculture',
+  },
+  {
     id: 'waterless-urinal',
     name: 'Waterless Odourless Urinal',
     tagline: '100% Zero-Water Flush Ceramic Eco-Sanitation Urinal',
@@ -23,7 +65,7 @@ export const productsData = [
       {
         type: 'maintenance',
         tag: 'LIFETIME ASSURANCE',
-        title: 'NO MAINTENANCE FOR A LIFETIME',
+        title: 'NO MAINTENANCE FOR LIFE TIME',
         desc: 'Zero mechanical flush valves, zero electronic sensors to service, and zero moving failure points. Clean vitreous ceramic with permanent passive durability.',
       },
       {
@@ -36,11 +78,12 @@ export const productsData = [
     description:
       'Engineered waterless and odourless ceramic urinal that operates with 100% zero water flush. Features built-in odour-trap coupling and anti-bacterial hygiene barrier. Ideal for commercial complexes, malls, offices, factories, hospitals, and educational institutions.',
     highlights: [
-      'Saves ~50,000 to 1,00,000 litres of fresh water per urinal every year',
+      'Direct manufacturer price of ₹ 10,000 / piece (including 18% GST)',
+      'NO MAINTENANCE FOR LIFE TIME: Zero mechanical flush valves or sensors to service',
+      'ZERO WATER LOSS: Saves ~50,000 to 1,00,000 litres of fresh water per urinal every year',
       'Specialized mechanical odour-barrier prevents foul drain gases completely',
       'Zero flush valves, zero sensors, zero leaks, and zero electric pump costs',
       'High-grade stain-resistant ceramic vitreous china with anti-splash contour',
-      'Direct manufacturer price of ₹ 10,000 / piece (including 18% GST)',
     ],
     idealFor: 'Offices, IT Parks, Malls, Universities, Factories, Hospitals & Public Restrooms',
   },
@@ -54,18 +97,18 @@ export const productsData = [
     icon: '🔩',
     themeColor: '#0369a1',
     badgeText: 'Universal Retrofit',
-    price: '₹1,500 / Piece (Incl. 18% GST)',
+    price: 'Rs 1500 including GST 18%',
     image: '/assets/images/waterless-urinal-waste-coupling.jpg',
     gallery: [
       '/assets/images/waterless-urinal-waste-coupling.jpg',
       '/assets/images/waterless-urinal-coupling-group.jpg',
     ],
-    quickSpecs: ['Stainless Steel', 'One-Way Odour Trap', '₹1,500 / Piece (Incl. 18% GST)', 'www.waterfreeurinal.in'],
+    quickSpecs: ['Rs 1,500 (Incl. 18% GST)', 'Stainless Steel', 'One-Way Odour Trap', 'Silicone Seal Gasket', 'www.waterfreeurinal.in'],
     featuredBenefits: [
       {
         type: 'maintenance',
         tag: 'LIFETIME DURABILITY',
-        title: 'NO MAINTENANCE FOR A LIFETIME',
+        title: 'NO MAINTENANCE FOR LIFE TIME',
         desc: 'Heavy-duty stainless steel build with permanent mechanical silicone odour trap. No cartridge replacements, zero chemical refills, and zero ongoing maintenance.',
       },
       {
@@ -78,11 +121,13 @@ export const productsData = [
     description:
       'Universal high-grade stainless steel waste coupling engineered with a one-way mechanical odour-seal membrane. Converts ANY conventional flushing urinal into a 100% waterless, odourless unit without breaking tiles or changing existing plumbing lines.',
     highlights: [
+      'Direct Manufacturer Rate: Rs 1500 including GST 18%',
+      'NO MAINTENANCE FOR LIFE TIME: Lifetime durability with mechanical silicone odour seal',
+      'ZERO WATER LOSS: 100% water saving, cuts 50,000 to 1,00,000 litres water waste per bowl/yr',
       'Universal retrofit: Fits all standard commercial & residential urinal bowls',
       'Advanced one-way odour barrier locks sewer gas, smell, and drain insects',
       'Heavy-duty stainless steel body with solid brass lock-nut & red silicone gasket',
       'Top perforated dome strainer stops cigarette butts, chewing gum & pipe debris',
-      'Direct manufacturer price of ₹1,500 / piece (including 18% GST)',
       'Official product engraved with www.waterfreeurinal.in for verified authenticity',
     ],
     idealFor: 'Commercial Buildings, Hotels, Existing Restroom Retrofits, Plumbers & Contractors',
@@ -349,6 +394,14 @@ function ProductCard({ prod, onSelectProductForRfq }) {
           ))}
         </div>
 
+        {/* Dedicated Highlight Rate Strip for Products */}
+        {prod.price && (
+          <div className="product-price-highlight-strip" aria-label="Official Rate">
+            <span className="price-strip-label">Official Rate:</span>
+            <strong className="price-strip-value">{prod.price}</strong>
+          </div>
+        )}
+
         {/* Core Selling Points Highlight Area */}
         {prod.featuredBenefits && prod.featuredBenefits.length > 0 && (
           <div className="product-featured-benefits-box" aria-label="Core Product Selling Points">
@@ -445,13 +498,19 @@ export default function OtherProductsSection({ onOpenDemo, showHeader = true, on
   const [activeCategory, setActiveCategory] = useState('ALL');
   const [searchQuery, setSearchQuery] = useState('');
 
+  const categoryCounts = productsData.reduce((acc, p) => {
+    acc[p.category] = (acc[p.category] || 0) + 1;
+    return acc;
+  }, {});
+
   const categories = [
-    { key: 'ALL', label: 'All Products', count: 10 },
-    { key: 'Waterless Sanitation', label: 'Waterless Sanitation', count: 2, icon: '🚻' },
-    { key: 'HVAC & Heating', label: 'HVAC & Solar', count: 2, icon: '♨️' },
-    { key: 'Roofing & Drainage', label: 'Roofing & Gutters', count: 3, icon: '🛡️' },
-    { key: 'PUF Panels', label: 'PUF Panels', count: 2, icon: '🏗️' },
-    { key: 'Doors & Interiors', label: 'WPC Doors', count: 1, icon: '🚪' },
+    { key: 'ALL', label: 'All Products', count: productsData.length },
+    { key: 'Water Conditioning', label: 'Water Softener / Conditioner', count: categoryCounts['Water Conditioning'] || 1, icon: '💧' },
+    { key: 'Waterless Sanitation', label: 'Waterless Sanitation', count: categoryCounts['Waterless Sanitation'] || 2, icon: '🚻' },
+    { key: 'HVAC & Heating', label: 'HVAC & Solar', count: categoryCounts['HVAC & Heating'] || 2, icon: '♨️' },
+    { key: 'Roofing & Drainage', label: 'Roofing & Gutters', count: categoryCounts['Roofing & Drainage'] || 3, icon: '🛡️' },
+    { key: 'PUF Panels', label: 'PUF Panels', count: categoryCounts['PUF Panels'] || 2, icon: '🏗️' },
+    { key: 'Doors & Interiors', label: 'WPC Doors', count: categoryCounts['Doors & Interiors'] || 1, icon: '🚪' },
   ];
 
   const filteredProducts = productsData.filter((prod) => {

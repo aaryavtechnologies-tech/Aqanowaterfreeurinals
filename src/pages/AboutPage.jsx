@@ -80,7 +80,7 @@ export default function AboutPage({ onOpenDemo }) {
               </div>
               <div className="spotlight-content">
                 <span className="spotlight-pill">LIFETIME ASSURANCE</span>
-                <h3>NO MAINTENANCE FOR A LIFETIME</h3>
+                <h3>NO MAINTENANCE FOR LIFE TIME</h3>
                 <p>
                   Zero sacrificial components and zero salt chemistry. The precision alloy core operates via self-induced galvanic potential, functioning without replenishment or servicing for 25+ years.
                 </p>

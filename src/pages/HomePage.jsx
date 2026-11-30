@@ -15,19 +15,33 @@ export default function HomePage({ onOpenDemo }) {
 
   return (
     <main>
+      {/* Top Banner Highlighting Core Breakthroughs */}
+      <div className="hero-announcement-strip" role="banner" aria-label="Core Guarantees">
+        <div className="container">
+          <div className="announcement-strip-content">
+            <span className="announcement-pill">💧 WATER SOFTENER / CONDITIONER</span>
+            <span className="announcement-guarantee">🛡️ <strong>NO MAINTENANCE FOR LIFE TIME</strong></span>
+            <span className="announcement-divider">•</span>
+            <span className="announcement-guarantee">🌊 <strong>ZERO WATER LOSS</strong></span>
+            <span className="announcement-divider">•</span>
+            <span className="announcement-sub">100% Salt-Free &amp; Zero Drain Wastage</span>
+          </div>
+        </div>
+      </div>
+
       {/* Hero Section */}
       <section className="hero-section">
         <div className="container">
           <div className="hero-grid">
             <div className="hero-content">
               <span className="hero-tagline">
-                <span>💧</span> Lifetime Hard Water Protection
+                <span>💧</span> MOLLISAQUA® WATER SOFTENER / CONDITIONER
               </span>
               <h1 className="hero-title">
-                Say Goodbye to Hard Water Problems <span className="text-gradient">Without Salt or Chemicals</span>
+                Next-Gen Catalytic Water Softener &amp; Conditioner <span className="text-gradient">Without Salt or Chemicals</span>
               </h1>
               <p className="hero-subtitle">
-                Revolutionary catalytic physical water conditioner designed for homes, societies, factories, and agricultural borewells. Protect your plumbing, end hair dryness, stop appliance scaling, and save thousands every year.
+                Revolutionary catalytic physical water softener and conditioner designed for homes, societies, factories, and agricultural borewells. Protect your plumbing, end hair dryness, stop appliance scaling, and save thousands every year.
               </p>
 
               {/* Major Selling Points Highlight Box */}
@@ -41,7 +55,7 @@ export default function HomePage({ onOpenDemo }) {
                   </div>
                   <div className="hero-benefit-body">
                     <span className="hero-benefit-pill-badge">LIFETIME ASSURANCE</span>
-                    <strong className="hero-benefit-headline">NO MAINTENANCE FOR A LIFETIME</strong>
+                    <strong className="hero-benefit-headline">NO MAINTENANCE FOR LIFE TIME</strong>
                     <span className="hero-benefit-sub">100% Fit &amp; Forget • Zero Salt • Zero Servicing Cost</span>
                   </div>
                 </div>
@@ -105,7 +119,7 @@ export default function HomePage({ onOpenDemo }) {
                     <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
                     <polyline points="9 12 11 14 15 10" />
                   </svg>
-                  <span>No Maintenance for a Lifetime</span>
+                  <span>No Maintenance for Life Time</span>
                 </div>
                 <div className="hero-floating-badge badge-bottom-right" aria-hidden="true">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" style={{ width: 15, height: 15 }}>
@@ -200,8 +214,8 @@ export default function HomePage({ onOpenDemo }) {
       <section className="section-py bg-soft-blue">
         <div className="container">
           <div className="section-header">
-            <span className="section-badge">Why Choose Us</span>
-            <h2 className="section-title">Why MOLLISAQUA® Outperforms Conventional Softeners</h2>
+            <span className="section-badge">Water Softener / Conditioner</span>
+            <h2 className="section-title">MOLLISAQUA® Water Softener &amp; Conditioner vs. Conventional Softeners</h2>
             <p className="section-desc">
               Traditional ion-exchange water softeners require thousands of rupees in salt bags every month, waste hundreds of litres during backwash, and add harmful sodium into your water.
             </p>
@@ -218,7 +232,7 @@ export default function HomePage({ onOpenDemo }) {
               </div>
               <div className="spotlight-content">
                 <span className="spotlight-pill">CORE BREAKTHROUGH #1</span>
-                <h3>NO MAINTENANCE FOR A LIFETIME</h3>
+                <h3>NO MAINTENANCE FOR LIFE TIME</h3>
                 <p>
                   Zero salt bags to purchase, zero resin beds to regenerate, and zero recurring servicing contracts. Install once and enjoy continuous catalytic hard water conditioning for 25+ years without human intervention.
                 </p>

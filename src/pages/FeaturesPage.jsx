@@ -44,7 +44,7 @@ export default function FeaturesPage({ onOpenDemo }) {
               </div>
               <div className="spotlight-content">
                 <span className="spotlight-pill">CORE BREAKTHROUGH #1</span>
-                <h3>NO MAINTENANCE FOR A LIFETIME</h3>
+                <h3>NO MAINTENANCE FOR LIFE TIME</h3>
                 <p>
                   Zero salt replenishment, zero replacement filters, zero electrical components, and zero regular servicing contracts. Install once and enjoy worry-free water conditioning for 25+ years.
                 </p>

@@ -33,6 +33,51 @@ export default function FeaturesPage({ onOpenDemo }) {
             </p>
           </div>
 
+          {/* Primary Core Breakthroughs: Lifetime No Maintenance & Zero Water Loss */}
+          <div className="product-spotlight-dual-banner" role="region" aria-label="Core Conditioner Advantages">
+            <div className="spotlight-card spotlight-maintenance">
+              <div className="spotlight-icon-circle" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                  <polyline points="9 12 11 14 15 10" />
+                </svg>
+              </div>
+              <div className="spotlight-content">
+                <span className="spotlight-pill">CORE BREAKTHROUGH #1</span>
+                <h3>NO MAINTENANCE FOR A LIFETIME</h3>
+                <p>
+                  Zero salt replenishment, zero replacement filters, zero electrical components, and zero regular servicing contracts. Install once and enjoy worry-free water conditioning for 25+ years.
+                </p>
+                <div className="spotlight-tags">
+                  <span>✓ 100% Fit &amp; Forget</span>
+                  <span>✓ Zero Salt / Chemical Cost</span>
+                  <span>✓ 25+ Yrs Lifespan</span>
+                </div>
+              </div>
+            </div>
+
+            <div className="spotlight-card spotlight-waterloss">
+              <div className="spotlight-icon-circle green-circle" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z" />
+                  <circle cx="12" cy="14" r="2.5" fill="currentColor" opacity="0.3" />
+                </svg>
+              </div>
+              <div className="spotlight-content">
+                <span className="spotlight-pill green-pill">CORE BREAKTHROUGH #2</span>
+                <h3>ZERO WATER LOSS</h3>
+                <p>
+                  Zero litres of water wasted in backwash or regeneration drain lines. Delivers 100% volumetric output, protecting Gujarat's precious groundwater aquifers with zero effluent penalties.
+                </p>
+                <div className="spotlight-tags">
+                  <span>✓ 0% Backwash Waste</span>
+                  <span>✓ 100% Volume Conserved</span>
+                  <span>✓ Eco-Friendly Guarantee</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
           <div className="grid-3">
             <div className="feature-card">
               <div className="feature-icon-box">🚫🧂</div>

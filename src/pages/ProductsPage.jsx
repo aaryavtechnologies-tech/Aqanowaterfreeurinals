@@ -69,16 +69,16 @@ export default function ProductsPage({ onOpenDemo }) {
               <span className="banner-stat-desc">Specialized Eco Products</span>
             </div>
             <div className="banner-stat-card">
-              <span className="banner-stat-number">100%</span>
-              <span className="banner-stat-desc">Anti-Corrosive &amp; Rust-Proof</span>
-            </div>
-            <div className="banner-stat-card">
               <span className="banner-stat-number">₹10,000</span>
               <span className="banner-stat-desc">Waterless Urinal (Incl. 18% GST)</span>
             </div>
             <div className="banner-stat-card">
-              <span className="banner-stat-number">Direct</span>
-              <span className="banner-stat-desc">Factory Supply &amp; Pricing</span>
+              <span className="banner-stat-number">₹1,500</span>
+              <span className="banner-stat-desc">Urinal Coupling (Incl. 18% GST)</span>
+            </div>
+            <div className="banner-stat-card">
+              <span className="banner-stat-number">100%</span>
+              <span className="banner-stat-desc">Zero Water Loss &amp; Lifetime Fit</span>
             </div>
           </div>
 

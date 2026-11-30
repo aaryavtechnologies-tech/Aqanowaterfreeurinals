@@ -19,6 +19,20 @@ export const productsData = [
       '/assets/images/waterless-urinal-top-view.jpg',
     ],
     quickSpecs: ['Zero Flush Water', 'Complete Odour Lock', '₹ 10,000 / Piece (Incl. 18% GST)', 'Ceramic Vitreous China'],
+    featuredBenefits: [
+      {
+        type: 'maintenance',
+        tag: 'LIFETIME ASSURANCE',
+        title: 'No Maintenance for a Lifetime',
+        desc: 'Zero mechanical flush valves, zero electronic sensors to service, and zero moving failure points. Clean vitreous ceramic with permanent passive durability.',
+      },
+      {
+        type: 'waterloss',
+        tag: '100% CONSERVATION',
+        title: 'Zero Water Loss',
+        desc: 'Operates with 100% zero flush water. Saves ~50,000 to 1,00,000 litres of fresh potable water per urinal fixture every single year.',
+      },
+    ],
     description:
       'Engineered waterless and odourless ceramic urinal that operates with 100% zero water flush. Features built-in odour-trap coupling and anti-bacterial hygiene barrier. Ideal for commercial complexes, malls, offices, factories, hospitals, and educational institutions.',
     highlights: [
@@ -40,13 +54,27 @@ export const productsData = [
     icon: '🔩',
     themeColor: '#0369a1',
     badgeText: 'Universal Retrofit',
-    price: 'Factory Direct Pricing',
+    price: '₹1,500 / Piece (Incl. 18% GST)',
     image: '/assets/images/waterless-urinal-waste-coupling.jpg',
     gallery: [
       '/assets/images/waterless-urinal-waste-coupling.jpg',
       '/assets/images/waterless-urinal-coupling-group.jpg',
     ],
-    quickSpecs: ['Stainless Steel', 'One-Way Odour Trap', 'Silicone Seal Gasket', 'www.waterfreeurinal.in'],
+    quickSpecs: ['Stainless Steel', 'One-Way Odour Trap', '₹1,500 / Piece (Incl. 18% GST)', 'www.waterfreeurinal.in'],
+    featuredBenefits: [
+      {
+        type: 'maintenance',
+        tag: 'LIFETIME DURABILITY',
+        title: 'No Maintenance for a Lifetime',
+        desc: 'Heavy-duty stainless steel build with permanent mechanical silicone odour trap. No cartridge replacements, zero chemical refills, and zero ongoing maintenance.',
+      },
+      {
+        type: 'waterloss',
+        tag: '100% CONSERVATION',
+        title: 'Zero Water Loss',
+        desc: 'Converts any conventional flushing urinal into a 100% zero-water fixture. Saves 50,000 to 1,00,000 litres of clean potable water per urinal bowl annually.',
+      },
+    ],
     description:
       'Universal high-grade stainless steel waste coupling engineered with a one-way mechanical odour-seal membrane. Converts ANY conventional flushing urinal into a 100% waterless, odourless unit without breaking tiles or changing existing plumbing lines.',
     highlights: [
@@ -54,6 +82,7 @@ export const productsData = [
       'Advanced one-way odour barrier locks sewer gas, smell, and drain insects',
       'Heavy-duty stainless steel body with solid brass lock-nut & red silicone gasket',
       'Top perforated dome strainer stops cigarette butts, chewing gum & pipe debris',
+      'Direct manufacturer price of ₹1,500 / piece (including 18% GST)',
       'Official product engraved with www.waterfreeurinal.in for verified authenticity',
     ],
     idealFor: 'Commercial Buildings, Hotels, Existing Restroom Retrofits, Plumbers & Contractors',
@@ -319,6 +348,34 @@ function ProductCard({ prod, onSelectProductForRfq }) {
             </span>
           ))}
         </div>
+
+        {/* Core Selling Points Highlight Area */}
+        {prod.featuredBenefits && prod.featuredBenefits.length > 0 && (
+          <div className="product-featured-benefits-box" aria-label="Core Product Selling Points">
+            {prod.featuredBenefits.map((fb, idx) => (
+              <div key={idx} className={`featured-benefit-card ${fb.type}`}>
+                <div className="featured-benefit-icon-wrap" aria-hidden="true">
+                  {fb.type === 'maintenance' ? (
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                      <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                      <polyline points="9 12 11 14 15 10" />
+                    </svg>
+                  ) : (
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                      <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z" />
+                      <circle cx="12" cy="14" r="2.5" fill="currentColor" opacity="0.3" />
+                    </svg>
+                  )}
+                </div>
+                <div className="featured-benefit-text">
+                  <span className="featured-benefit-tag">{fb.tag}</span>
+                  <strong className="featured-benefit-title">{fb.title}</strong>
+                  <p className="featured-benefit-desc">{fb.desc}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+        )}
 
         <p className="product-card-desc">{prod.description}</p>
 

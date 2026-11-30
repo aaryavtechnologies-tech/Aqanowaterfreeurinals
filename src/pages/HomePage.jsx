@@ -30,6 +30,37 @@ export default function HomePage({ onOpenDemo }) {
                 Revolutionary catalytic physical water conditioner designed for homes, societies, factories, and agricultural borewells. Protect your plumbing, end hair dryness, stop appliance scaling, and save thousands every year.
               </p>
 
+              {/* Major Selling Points Highlight Box */}
+              <div className="hero-benefits-grid" role="region" aria-label="Core Breakthrough Guarantees">
+                <div className="hero-benefit-item hero-benefit-lifetime">
+                  <div className="hero-benefit-icon-box" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                      <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                      <polyline points="9 12 11 14 15 10" />
+                    </svg>
+                  </div>
+                  <div className="hero-benefit-body">
+                    <span className="hero-benefit-pill-badge">LIFETIME ASSURANCE</span>
+                    <strong className="hero-benefit-headline">NO MAINTENANCE FOR A LIFETIME</strong>
+                    <span className="hero-benefit-sub">100% Fit &amp; Forget • Zero Salt • Zero Servicing Cost</span>
+                  </div>
+                </div>
+
+                <div className="hero-benefit-item hero-benefit-waterloss">
+                  <div className="hero-benefit-icon-box" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                      <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z" />
+                      <circle cx="12" cy="14" r="2.5" fill="currentColor" opacity="0.3" />
+                    </svg>
+                  </div>
+                  <div className="hero-benefit-body">
+                    <span className="hero-benefit-pill-badge badge-green">100% CONSERVATION</span>
+                    <strong className="hero-benefit-headline">ZERO WATER LOSS</strong>
+                    <span className="hero-benefit-sub">0% Drain Wastage • Zero Backwash • 100% Water Preserved</span>
+                  </div>
+                </div>
+              </div>
+
               <div className="hero-cta-group">
                 <button type="button" className="btn btn-accent btn-lg" onClick={onOpenDemo}>
                   <span>📅</span> Book Live Demo
@@ -67,7 +98,23 @@ export default function HomePage({ onOpenDemo }) {
             </div>
 
             <div className="hero-image-wrapper">
-              <div className="hero-image-card" style={{ background: '#ffffff', padding: '1rem', display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
+              <div className="hero-image-card" style={{ background: '#ffffff', padding: '1rem', display: 'flex', flexDirection: 'column', alignItems: 'center', position: 'relative' }}>
+                {/* Floating Highlights over Image Card */}
+                <div className="hero-floating-badge badge-top-left" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" style={{ width: 15, height: 15 }}>
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                    <polyline points="9 12 11 14 15 10" />
+                  </svg>
+                  <span>No Maintenance for a Lifetime</span>
+                </div>
+                <div className="hero-floating-badge badge-bottom-right" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" style={{ width: 15, height: 15 }}>
+                    <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z" />
+                    <circle cx="12" cy="14" r="2" fill="currentColor" opacity="0.3" />
+                  </svg>
+                  <span>Zero Water Loss</span>
+                </div>
+
                 <img
                   src="/assets/images/mollisaqua-product-units.jpg"
                   alt="MOLLISAQUA Water Conditioner Genuine Product Range"
@@ -158,6 +205,51 @@ export default function HomePage({ onOpenDemo }) {
             <p className="section-desc">
               Traditional ion-exchange water softeners require thousands of rupees in salt bags every month, waste hundreds of litres during backwash, and add harmful sodium into your water.
             </p>
+          </div>
+
+          {/* Core Selling Points Spotlight for Water Softener / Conditioner */}
+          <div className="product-spotlight-dual-banner" role="region" aria-label="Core Conditioner Advantages">
+            <div className="spotlight-card spotlight-maintenance">
+              <div className="spotlight-icon-circle" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                  <polyline points="9 12 11 14 15 10" />
+                </svg>
+              </div>
+              <div className="spotlight-content">
+                <span className="spotlight-pill">CORE BREAKTHROUGH #1</span>
+                <h3>NO MAINTENANCE FOR A LIFETIME</h3>
+                <p>
+                  Zero salt bags to purchase, zero resin beds to regenerate, and zero recurring servicing contracts. Install once and enjoy continuous catalytic hard water conditioning for 25+ years without human intervention.
+                </p>
+                <div className="spotlight-tags">
+                  <span>✓ 100% Fit &amp; Forget</span>
+                  <span>✓ Zero Salt or Chemicals</span>
+                  <span>✓ 25+ Yrs Lifespan</span>
+                </div>
+              </div>
+            </div>
+
+            <div className="spotlight-card spotlight-waterloss">
+              <div className="spotlight-icon-circle green-circle" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z" />
+                  <circle cx="12" cy="14" r="2.5" fill="currentColor" opacity="0.3" />
+                </svg>
+              </div>
+              <div className="spotlight-content">
+                <span className="spotlight-pill green-pill">CORE BREAKTHROUGH #2</span>
+                <h3>ZERO WATER LOSS</h3>
+                <p>
+                  Conventional softeners drain away 20% to 30% of precious water during backwash regeneration cycles. MOLLISAQUA® conditions 100% of the water passing through with absolutely zero drain waste.
+                </p>
+                <div className="spotlight-tags">
+                  <span>✓ 0% Backwash Waste</span>
+                  <span>✓ 100% Volume Conserved</span>
+                  <span>✓ Eco-Friendly Guarantee</span>
+                </div>
+              </div>
+            </div>
           </div>
 
           <div className="table-responsive">

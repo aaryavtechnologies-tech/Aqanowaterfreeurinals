@@ -23,13 +23,13 @@ export const productsData = [
       {
         type: 'maintenance',
         tag: 'LIFETIME ASSURANCE',
-        title: 'No Maintenance for a Lifetime',
+        title: 'NO MAINTENANCE FOR A LIFETIME',
         desc: 'Zero mechanical flush valves, zero electronic sensors to service, and zero moving failure points. Clean vitreous ceramic with permanent passive durability.',
       },
       {
         type: 'waterloss',
         tag: '100% CONSERVATION',
-        title: 'Zero Water Loss',
+        title: 'ZERO WATER LOSS',
         desc: 'Operates with 100% zero flush water. Saves ~50,000 to 1,00,000 litres of fresh potable water per urinal fixture every single year.',
       },
     ],
@@ -65,13 +65,13 @@ export const productsData = [
       {
         type: 'maintenance',
         tag: 'LIFETIME DURABILITY',
-        title: 'No Maintenance for a Lifetime',
+        title: 'NO MAINTENANCE FOR A LIFETIME',
         desc: 'Heavy-duty stainless steel build with permanent mechanical silicone odour trap. No cartridge replacements, zero chemical refills, and zero ongoing maintenance.',
       },
       {
         type: 'waterloss',
         tag: '100% CONSERVATION',
-        title: 'Zero Water Loss',
+        title: 'ZERO WATER LOSS',
         desc: 'Converts any conventional flushing urinal into a 100% zero-water fixture. Saves 50,000 to 1,00,000 litres of clean potable water per urinal bowl annually.',
       },
     ],
@@ -352,6 +352,9 @@ function ProductCard({ prod, onSelectProductForRfq }) {
         {/* Core Selling Points Highlight Area */}
         {prod.featuredBenefits && prod.featuredBenefits.length > 0 && (
           <div className="product-featured-benefits-box" aria-label="Core Product Selling Points">
+            <div className="featured-benefits-header-bar">
+              <span className="featured-benefits-header-badge">★ CORE MANUFACTURER GUARANTEES</span>
+            </div>
             {prod.featuredBenefits.map((fb, idx) => (
               <div key={idx} className={`featured-benefit-card ${fb.type}`}>
                 <div className="featured-benefit-icon-wrap" aria-hidden="true">

@@ -1,6 +1,7 @@
 import React, { useEffect, useState, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import OtherProductsSection, { productsData } from '../components/OtherProductsSection';
+import GlobalChoiceSection from '../components/GlobalChoiceSection';
 import CtaRibbon from '../components/CtaRibbon';
 
 export default function ProductsPage({ onOpenDemo }) {
@@ -84,8 +85,11 @@ export default function ProductsPage({ onOpenDemo }) {
 
           {/* High Visibility Action Buttons */}
           <div className="page-banner-cta-group">
-            <a href="#other-products" className="btn btn-accent btn-lg">
-              <span>📦</span> Explore All 10 Products ↓
+            <a href="#global-choice" className="btn btn-accent btn-lg">
+              <span>⚡</span> GLOBAL CHOICE BRAND (Solar AC &amp; Heat Pump) ↓
+            </a>
+            <a href="#other-products" className="btn btn-outline-white btn-lg">
+              <span>📦</span> Explore All {productsData.length} Products ↓
             </a>
             <a
               href="https://wa.me/917984515685?text=Hello%20Mukeshbhai,%20I%20would%20like%20to%20inquire%20about%20your%20extended%20sustainable%20product%20range."
@@ -104,6 +108,9 @@ export default function ProductsPage({ onOpenDemo }) {
           </div>
         </div>
       </section>
+
+      {/* GLOBAL CHOICE BRAND — Dedicated Solar AC & Heat Pump Product Sections */}
+      <GlobalChoiceSection />
 
       {/* Main Products Grid (without repeating the header) */}
       <OtherProductsSection
@@ -154,11 +161,13 @@ export default function ProductsPage({ onOpenDemo }) {
                     required
                     className="product-select-dropdown"
                   >
-                    {productsData.map((p) => (
-                      <option key={p.id} value={p.name}>
-                        {p.icon} {p.name} {p.status === 'COMING SOON' ? '— (COMING SOON)' : ''}
-                      </option>
-                    ))}
+                    {productsData
+                      .filter((p) => !p.hideContact)
+                      .map((p) => (
+                        <option key={p.id} value={p.name}>
+                          {p.icon} {p.name} {p.status === 'COMING SOON' ? '— (COMING SOON)' : ''}
+                        </option>
+                      ))}
                   </select>
                 </div>
 

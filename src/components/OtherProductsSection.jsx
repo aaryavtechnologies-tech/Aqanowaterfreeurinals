@@ -134,26 +134,40 @@ export const productsData = [
   },
   {
     id: 'heat-pump',
-    name: 'Heat Pump (Hot Water)',
-    tagline: 'Thermodynamic High-Efficiency Water Heating System',
+    name: 'Heat Pump — GLOBAL CHOICE BRAND',
+    tagline: 'UP TO 70% LESS POWER CONSUMPTION • Energy-Saving Thermodynamic Water Heating',
     category: 'HVAC & Heating',
     categoryIcon: '♨️',
-    status: 'COMING SOON',
+    status: 'AVAILABLE',
+    hideContact: true,
     icon: '♨️',
-    themeColor: '#ea580c',
-    badgeText: '75% Power Saving',
-    price: 'Coming Soon',
-    quickSpecs: ['Air-to-Water', '24/7 All-Weather', 'Smart Digital Control'],
-    description:
-      'Next-generation thermodynamic air-to-water heat pump extracting ambient heat from the air to heat water at up to 75% lower electricity consumption than conventional electric geysers.',
-    highlights: [
-      'Cuts domestic & commercial water heating power bills by 70% to 80%',
-      '24/7 continuous operation in all weather conditions (rain, winter, night)',
-      'Smart microcomputer digital control with automatic temperature setting',
-      'Eco-friendly low-GWP refrigerant with titanium/stainless heat exchanger',
-      'Centralized hot water supply for multiple bathrooms simultaneously',
+    themeColor: '#0284c7',
+    badgeText: 'UP TO 70% LESS POWER',
+    brandLabel: 'GLOBAL CHOICE BRAND',
+    image: '/assets/images/global-choice-heat-pump.jpg',
+    gallery: [
+      '/assets/images/global-choice-heat-pump.jpg',
     ],
-    idealFor: 'Bungalows, Villas, Hotels, Hospitals, Hostels & Residential Societies',
+    quickSpecs: ['UP TO 70% LESS POWER CONSUMPTION', '12 Yrs Compressor Warranty', '5 Yrs PCB Warranty', '3 Power Options'],
+    operatingOptions: [
+      { title: 'Inverter + Battery', desc: 'Operates using an inverter and battery.' },
+      { title: 'Direct Electricity', desc: 'Operates using a regular electricity connection.' },
+      { title: 'Solar Power', desc: 'Operates using solar energy.' },
+    ],
+    warranties: [
+      { years: '12 YEARS WARRANTY', part: 'Compressor' },
+      { years: '5 YEARS WARRANTY', part: 'PCB (Printed Circuit Board)' },
+    ],
+    description:
+      'GLOBAL CHOICE BRAND energy-saving thermodynamic air-to-water Heat Pump extracts ambient thermal energy for efficient water heating—engineered for UP TO 70% LESS POWER CONSUMPTION compared to conventional electric water heaters.',
+    highlights: [
+      'Energy Saving: Engineered for UP TO 70% LESS POWER CONSUMPTION',
+      'Three Operating Options: Inverter + Battery, Direct Electricity, and Solar Power',
+      '12 YEARS WARRANTY – Compressor for durable long-term operation',
+      '5 YEARS WARRANTY – PCB (Printed Circuit Board) for smart control protection',
+      'Insulated thermal tank and precision thermodynamic heat exchange',
+    ],
+    idealFor: 'Homes, Bungalows, Villas, Apartments, Hotels & Energy-Conscious Properties',
   },
   {
     id: 'nc-roof',
@@ -272,26 +286,40 @@ export const productsData = [
   },
   {
     id: 'solar-ac',
-    name: 'Solar AC (Solar Air Conditioner)',
-    tagline: 'Hybrid Direct Solar-Powered Air Conditioning System',
+    name: 'Solar AC — GLOBAL CHOICE BRAND',
+    tagline: 'UP TO 70% LESS POWER CONSUMPTION • Solar-Powered Air Conditioning System',
     category: 'HVAC & Heating',
     categoryIcon: '☀️',
     status: 'AVAILABLE',
+    hideContact: true,
     icon: '☀️',
-    themeColor: '#d97706',
-    badgeText: 'Direct Solar PV',
-    price: 'Hybrid Solar Inverter',
-    quickSpecs: ['Daytime Zero Grid', 'DC Inverter Tech', 'Blends Solar & AC Grid'],
-    description:
-      'Next-generation hybrid solar air conditioner operating directly on solar photovoltaic (PV) DC electricity during daytime peak heat, minimizing or eliminating electricity meter consumption.',
-    highlights: [
-      'Operates seamlessly on direct solar PV power during high sunshine hours',
-      'Slashes daytime air-conditioning electric bills by up to 70% - 90%',
-      'Intelligent dual-power controller automatically blends solar and grid AC power',
-      'High-efficiency DC inverter rotary compressor with eco refrigerant',
-      'No expensive inverter batteries required for daytime direct operation',
+    themeColor: '#059669',
+    badgeText: 'UP TO 70% LESS POWER',
+    brandLabel: 'GLOBAL CHOICE BRAND',
+    image: '/assets/images/global-choice-solar-ac.jpg',
+    gallery: [
+      '/assets/images/global-choice-solar-ac.jpg',
     ],
-    idealFor: 'Offices, Shops, Bungalows, Factories, Clinics & Farmhouses',
+    quickSpecs: ['UP TO 70% LESS POWER CONSUMPTION', 'Solar + Inverter + Grid', '12 Yrs Compressor Warranty', '5 Yrs PCB Warranty'],
+    operatingOptions: [
+      { title: 'Inverter + Battery', desc: 'Operates using an inverter and battery.' },
+      { title: 'Direct Electricity', desc: 'Operates using a regular electricity connection.' },
+      { title: 'Solar Power', desc: 'Operates using solar energy.' },
+    ],
+    warranties: [
+      { years: '12 YEARS WARRANTY', part: 'Compressor' },
+      { years: '5 YEARS WARRANTY', part: 'PCB (Printed Circuit Board)' },
+    ],
+    description:
+      'GLOBAL CHOICE BRAND energy-efficient Solar AC showcases clean solar-powered cooling alongside seamless compatibility with inverter backup and regular grid power—designed for UP TO 70% LESS POWER CONSUMPTION.',
+    highlights: [
+      'Energy Efficiency: Engineered for UP TO 70% LESS POWER CONSUMPTION',
+      'Three Operating Options: Inverter + Battery, Direct Electricity, and Solar Power',
+      'Solar-Powered Operation: Runs directly on solar energy during peak sunshine hours',
+      '12 YEARS WARRANTY – Compressor for reliable cooling performance',
+      '5 YEARS WARRANTY – PCB (Printed Circuit Board) for electronic peace of mind',
+    ],
+    idealFor: 'Homes, Offices, Shops, Clinics, Bungalows & Sustainable Living Spaces',
   },
   {
     id: 'wpc-door-frame',
@@ -326,7 +354,7 @@ function ProductCard({ prod, onSelectProductForRfq }) {
     : `Hello Mukeshbhai, I would like more information, technical catalogue, and pricing for ${prod.name}.`;
 
   return (
-    <article key={prod.id} className="product-range-card modern-card">
+    <article key={prod.id} className={`product-range-card modern-card ${prod.brandLabel ? 'gc-catalog-card' : ''}`}>
       {/* Product Image Wrap (If images available) */}
       {prod.image && (
         <div className="product-card-image-wrap">
@@ -340,6 +368,9 @@ function ProductCard({ prod, onSelectProductForRfq }) {
           />
           {prod.price && (
             <span className="product-price-badge">{prod.price}</span>
+          )}
+          {!prod.price && prod.brandLabel && (
+            <span className="product-price-badge gc-card-brand-badge">{prod.brandLabel}</span>
           )}
         </div>
       )}
@@ -402,6 +433,32 @@ function ProductCard({ prod, onSelectProductForRfq }) {
           </div>
         )}
 
+        {/* GLOBAL CHOICE BRAND Energy & Warranty Strip */}
+        {prod.brandLabel && (
+          <div className="gc-card-callout-box" aria-label="Brand Power & Warranty Highlights">
+            <div className="gc-card-saving-pill">⚡ UP TO 70% LESS POWER CONSUMPTION</div>
+            {prod.operatingOptions && (
+              <div className="gc-card-modes-row">
+                {prod.operatingOptions.map((opt, idx) => (
+                  <span key={idx} className="gc-card-mode-chip" title={opt.desc}>
+                    {opt.title}
+                  </span>
+                ))}
+              </div>
+            )}
+            {prod.warranties && (
+              <div className="gc-card-warranty-row">
+                {prod.warranties.map((w, idx) => (
+                  <div key={idx} className="gc-card-warranty-pill">
+                    <strong>{w.years}</strong>
+                    <span>{w.part}</span>
+                  </div>
+                ))}
+              </div>
+            )}
+          </div>
+        )}
+
         {/* Core Selling Points Highlight Area */}
         {prod.featuredBenefits && prod.featuredBenefits.length > 0 && (
           <div className="product-featured-benefits-box" aria-label="Core Product Selling Points">
@@ -457,39 +514,41 @@ function ProductCard({ prod, onSelectProductForRfq }) {
         </div>
       </div>
 
-      {/* Card Action Footer */}
-      <div className="product-card-footer">
-        <a
-          href={`https://wa.me/917984515685?text=${encodeURIComponent(whatsappText)}`}
-          target="_blank"
-          rel="noopener noreferrer"
-          className={`btn ${isComingSoon ? 'btn-whatsapp' : 'btn-primary'} btn-sm card-action-btn`}
-        >
-          <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24" style={{ flexShrink: 0 }}>
-            <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2ZM12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.16 12.04 20.16C10.61 20.16 9.2 19.78 7.97 19.05L7.68 18.88L4.56 19.7L5.39 16.66L5.2 16.36C4.4 15.08 3.97 13.51 3.97 11.91C3.97 7.37 7.67 3.67 12.05 3.67ZM8.86 7.47C8.66 7.47 8.33 7.54 8.05 7.84C7.78 8.14 7.02 8.85 7.02 10.3C7.02 11.75 8.08 13.15 8.22 13.35C8.37 13.55 10.3 16.53 13.26 17.81C13.97 18.11 14.52 18.3 14.95 18.43C15.66 18.66 16.31 18.63 16.82 18.55C17.39 18.47 18.57 17.84 18.82 17.14C19.06 16.44 19.06 15.83 18.99 15.71C18.92 15.59 18.72 15.52 18.42 15.37C18.12 15.22 16.65 14.5 16.38 14.4C16.1 14.3 15.91 14.25 15.71 14.55C15.51 14.85 14.95 15.52 14.77 15.71C14.6 15.91 14.43 15.93 14.13 15.78C13.83 15.63 12.87 15.32 11.73 14.3C10.84 13.51 10.25 12.53 10.07 12.23C9.9 11.93 10.05 11.77 10.2 11.62C10.34 11.49 10.5 11.27 10.65 11.1C10.8 10.93 10.85 10.81 10.95 10.61C11.05 10.41 11 10.24 10.92 10.09C10.85 9.94 10.25 8.47 10.01 7.87C9.77 7.29 9.53 7.37 9.35 7.36C9.18 7.35 8.99 7.47 8.86 7.47Z" />
-          </svg>
-          <span>{isComingSoon ? 'Pre-Enquire on WhatsApp' : 'Get Quote on WhatsApp'}</span>
-        </a>
-        {onSelectProductForRfq ? (
-          <button
-            type="button"
-            className="btn btn-outline btn-sm"
-            onClick={() => onSelectProductForRfq(prod.name)}
-            title="Fill online enquiry form for this product"
-          >
-            RFQ Form ↓
-          </button>
-        ) : (
+      {/* Card Action Footer (Omitted for products with hideContact) */}
+      {!prod.hideContact && (
+        <div className="product-card-footer">
           <a
-            href="tel:+917984515685"
-            className="btn btn-outline btn-sm"
-            aria-label={`Call for ${prod.name}`}
-            title="Call Mukeshbhai Thakkar"
+            href={`https://wa.me/917984515685?text=${encodeURIComponent(whatsappText)}`}
+            target="_blank"
+            rel="noopener noreferrer"
+            className={`btn ${isComingSoon ? 'btn-whatsapp' : 'btn-primary'} btn-sm card-action-btn`}
           >
-            📞 Call
+            <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24" style={{ flexShrink: 0 }}>
+              <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2ZM12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.16 12.04 20.16C10.61 20.16 9.2 19.78 7.97 19.05L7.68 18.88L4.56 19.7L5.39 16.66L5.2 16.36C4.4 15.08 3.97 13.51 3.97 11.91C3.97 7.37 7.67 3.67 12.05 3.67ZM8.86 7.47C8.66 7.47 8.33 7.54 8.05 7.84C7.78 8.14 7.02 8.85 7.02 10.3C7.02 11.75 8.08 13.15 8.22 13.35C8.37 13.55 10.3 16.53 13.26 17.81C13.97 18.11 14.52 18.3 14.95 18.43C15.66 18.66 16.31 18.63 16.82 18.55C17.39 18.47 18.57 17.84 18.82 17.14C19.06 16.44 19.06 15.83 18.99 15.71C18.92 15.59 18.72 15.52 18.42 15.37C18.12 15.22 16.65 14.5 16.38 14.4C16.1 14.3 15.91 14.25 15.71 14.55C15.51 14.85 14.95 15.52 14.77 15.71C14.6 15.91 14.43 15.93 14.13 15.78C13.83 15.63 12.87 15.32 11.73 14.3C10.84 13.51 10.25 12.53 10.07 12.23C9.9 11.93 10.05 11.77 10.2 11.62C10.34 11.49 10.5 11.27 10.65 11.1C10.8 10.93 10.85 10.81 10.95 10.61C11.05 10.41 11 10.24 10.92 10.09C10.85 9.94 10.25 8.47 10.01 7.87C9.77 7.29 9.53 7.37 9.35 7.36C9.18 7.35 8.99 7.47 8.86 7.47Z" />
+            </svg>
+            <span>{isComingSoon ? 'Pre-Enquire on WhatsApp' : 'Get Quote on WhatsApp'}</span>
           </a>
-        )}
-      </div>
+          {onSelectProductForRfq ? (
+            <button
+              type="button"
+              className="btn btn-outline btn-sm"
+              onClick={() => onSelectProductForRfq(prod.name)}
+              title="Fill online enquiry form for this product"
+            >
+              RFQ Form ↓
+            </button>
+          ) : (
+            <a
+              href="tel:+917984515685"
+              className="btn btn-outline btn-sm"
+              aria-label={`Call for ${prod.name}`}
+              title="Call Mukeshbhai Thakkar"
+            >
+              📞 Call
+            </a>
+          )}
+        </div>
+      )}
     </article>
   );
 }

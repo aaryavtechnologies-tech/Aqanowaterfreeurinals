@@ -3184,7 +3184,8 @@ dialog::backdrop {
   display: flex;
   flex-direction: column;
   gap: 0.2rem;
-  margin-bottom: 1.25rem;
+  margin-top: auto;
+  margin-bottom: 0;
 }
 
 .ideal-label {
